@@ -1,0 +1,8 @@
+{
+ "build": 14,
+ "version": "1.0.14",
+ "exe": "https://raw.githubusercontent.com/OzodbekNapasov/ovoz-updates/main/OVOZ-win-14.exe",
+ "sha256": "8966d648e43588bd3ba7d88dbd476bd73a90d3f3ab6edb48de38d2d414105bab",
+ "notes": "Jonli matn yangi modelga o'tkazildi: gapirganingiz sari yozilib boradi",
+ "installer": "https://github.com/OzodbekNapasov/ovoz-updates/raw/main/OVOZ-Setup.exe"
+}
